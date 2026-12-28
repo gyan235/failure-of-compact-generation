@@ -1,12 +1,25 @@
 
 cff-version: 1.2.0
-message: "If you cite this manuscript, please use the following metadata."
+message: "Please cite the manuscript as indicated below."
 title: "Failure of Compact Generation for D-Modules on the Stack of G-Bundles with Principal Level Structure"
 authors:
   - family-names: Kashyap
     given-names: Rudrendra
     affiliation: University of Pittsburgh
-version: "1.0"
-date-released: "2026-12-15"
-url: "https://github.com/gyan235/failure-of-compact-generation/releases/tag/v1.0"
-type: article
+version: "2.0"
+date-released: "2026-12-28"
+url: "https://github.com/gyan235/failure-of-compact-generation/releases/tag/v2.0"
+
+preferred-citation:
+  type: unpublished
+  title: "Failure of Compact Generation for D-Modules on the Stack of G-Bundles with Principal Level Structure"
+  authors:
+    - family-names: Kashyap
+      given-names: Rudrendra
+      affiliation: University of Pittsburgh
+  year: 2026
+  month: 12
+  version: "2.0"
+  date-released: "2026-12-28"
+  notes: "Revised manuscript, December 28, 2026. First version, December 15, 2026."
+  url: "https://github.com/gyan235/failure-of-compact-generation/releases/tag/v2.0"
